@@ -1,4 +1,4 @@
-# IFK — Job Queue dengan Python Celery
+# Job Queue dengan Python Celery
 
 Repositori ini merupakan pengerjaan tugas **T2-KBJ: Job Queue dengan Python Celery**
 (mata kuliah *Komputasi Berbasis Jaringan*, S2 Informatika UNESA).
